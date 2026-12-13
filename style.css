@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f8;
+    color: #333;
+}
+
+/* Navigation bar */
+
+nav {
+    background-color: #172554;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* Home page */
+
+.home {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.home h1 {
+    color: #172554;
+    font-size: 35px;
+}
+
+/* Content container */
+
+.container {
+    background-color: white;
+    width: 75%;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+.container h1 {
+    text-align: center;
+    color: #172554;
+}
+
+.container h2 {
+    color: #1e40af;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+}
+
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #dbeafe;
+}
+
+/* Buttons */
+
+button {
+    background-color: #1e40af;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #172554;
+}
+
+/* Footer */
+
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
